@@ -5,6 +5,7 @@
 - [Instalação do ambiente](Instalacao-do-ambiente)
 - [Modelo de dados](Modelo-de-dados)
 - [Testes](Testes)
+- [Deploy automático](Deploy-automatico)
 - [Deploy em produção](Deploy-em-producao)
 - [Checklist de segurança](Checklist-de-seguranca)
 - [Conectar o WhatsApp](Conectar-o-WhatsApp)
