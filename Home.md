@@ -188,6 +188,7 @@ Projeto de Portfólio. Engenharia de Software, Católica SC. 2026
 - [Modelo de dados](Modelo-de-dados)
 - [Testes](Testes)
 - [Deploy automático](Deploy-automatico)
+- [Documentos legais](Documentos-legais)
 - [Deploy em produção](Deploy-em-producao)
 - [Checklist de segurança](Checklist-de-seguranca)
 - [Conectar o WhatsApp](Conectar-o-WhatsApp)

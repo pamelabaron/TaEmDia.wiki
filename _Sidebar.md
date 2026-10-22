@@ -6,6 +6,7 @@
 - [Modelo de dados](Modelo-de-dados)
 - [Testes](Testes)
 - [Deploy automático](Deploy-automatico)
+- [Documentos legais](Documentos-legais)
 - [Deploy em produção](Deploy-em-producao)
 - [Checklist de segurança](Checklist-de-seguranca)
 - [Conectar o WhatsApp](Conectar-o-WhatsApp)
