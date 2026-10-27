@@ -11,3 +11,4 @@
 - [Checklist de segurança](Checklist-de-seguranca)
 - [Conectar o WhatsApp](Conectar-o-WhatsApp)
 - [Login com o Google](Login-com-o-Google)
+- [Análise estática](Analise-estatica)
