@@ -194,3 +194,5 @@ Projeto de Portfólio. Engenharia de Software, Católica SC. 2026
 - [Conectar o WhatsApp](Conectar-o-WhatsApp)
 - [Login com o Google](Login-com-o-Google)
 - [Análise estática](Analise-estatica)
+- [Decisões técnicas](Decisoes-tecnicas)
+- [Monitoramento](Monitoramento)
