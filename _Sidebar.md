@@ -12,5 +12,7 @@
 - [Conectar o WhatsApp](Conectar-o-WhatsApp)
 - [Login com o Google](Login-com-o-Google)
 - [Análise estática](Analise-estatica)
+- [Convenções do projeto](Convencoes-do-projeto)
 - [Decisões técnicas](Decisoes-tecnicas)
 - [Monitoramento](Monitoramento)
+- [Zona morta](Zona-morta)
