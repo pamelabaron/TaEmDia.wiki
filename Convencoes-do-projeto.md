@@ -22,7 +22,7 @@ correspondente (RF, RNF ou RN) vai citado no comentário e na mensagem de commit
 - **O dia de hoje é o de Brasília.** O servidor roda em UTC; quem pergunta o
   dia a ele erra por um dia entre 21h e meia-noite. Usar `hoje_brasilia()`.
 - **Regras de negócio como funções puras** sempre que possível. É o que mantém
-  a suíte rápida e a cobertura alta. Ver [testes.md](testes.md).
+  a suíte rápida e a cobertura alta. Ver [testes.md](Testes).
 
 ## Interface
 
@@ -58,4 +58,4 @@ correspondente (RF, RNF ou RN) vai citado no comentário e na mensagem de commit
 - Nunca versionar `.env` nem certificados.
 
 Os erros que já custaram tempo neste projeto estão em
-[zona-morta.md](zona-morta.md).
+[zona-morta.md](Zona-morta).

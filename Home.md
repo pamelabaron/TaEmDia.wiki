@@ -128,6 +128,11 @@ São 727 testes no backend, cobrindo 95% do código, e 260 no frontend, cobrindo
 
 | Documento | Sobre |
 |---|---|
+| [RFC](https://github.com/pamelabaron/TaEmDia/blob/main/docs/rfc/RFC-TaEmDia.pdf) | A proposta do projeto, versão 2.0, com a situação atual no capítulo 8 |
+| [docs/requisitos.md](Requisitos-e-casos-de-uso) | Requisitos, regras de negócio e casos de uso |
+| [docs/arquitetura.md](Arquitetura) | Diagramas C4: contexto, containers e componentes |
+| [docs/roteiro-do-avaliador.md](Roteiro-do-avaliador) | Passo a passo para testar o sistema em produção |
+| [docs/evidencias/](https://github.com/pamelabaron/TaEmDia/blob/main/docs/evidencias/) | Prints de cobertura, CI/CD e monitoramento |
 | [COMO-RODAR.md](Como-rodar-o-projeto) | Instalar e rodar |
 | [docs/convencoes.md](Convencoes-do-projeto) | As regras que valem para o código inteiro |
 | [docs/zona-morta.md](Zona-morta) | Erros já cometidos no projeto, e como evitar cada um |
@@ -168,6 +173,9 @@ São as metas definidas no RFC:
 
 ## Documentação
 
+- [Roteiro do avaliador](Roteiro-do-avaliador)
+- [Requisitos e casos de uso](Requisitos-e-casos-de-uso)
+- [Arquitetura](Arquitetura)
 - [Como rodar o projeto](Como-rodar-o-projeto)
 - [Instalação do ambiente](Instalacao-do-ambiente)
 - [Modelo de dados](Modelo-de-dados)

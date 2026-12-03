@@ -1,6 +1,9 @@
 ### TáEmDia
 
 - [Início](Home)
+- [Roteiro do avaliador](Roteiro-do-avaliador)
+- [Requisitos e casos de uso](Requisitos-e-casos-de-uso)
+- [Arquitetura](Arquitetura)
 - [Como rodar o projeto](Como-rodar-o-projeto)
 - [Instalação do ambiente](Instalacao-do-ambiente)
 - [Modelo de dados](Modelo-de-dados)

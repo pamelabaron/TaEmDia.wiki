@@ -31,10 +31,10 @@ situação volta ao normal:
 | `taemdia-monitor-parado` | o vigia não roda nenhuma vez em 10 minutos |
 | `taemdia-servidor-travado` | a máquina falha no status check da AWS 2 minutos seguidos |
 
-Tudo nasce de um arquivo só, [infra/monitor-aws.yaml](../infra/monitor-aws.yaml),
+Tudo nasce de um arquivo só, [infra/monitor-aws.yaml](https://github.com/pamelabaron/TaEmDia/blob/main/infra/monitor-aws.yaml),
 um modelo do CloudFormation. O código do vigia está dentro dele. Os detalhes e
 as decisões estão em
-[especificacoes/monitor-aws.md](especificacoes/monitor-aws.md).
+[especificacoes/monitor-aws.md](https://github.com/pamelabaron/TaEmDia/blob/main/docs/especificacoes/monitor-aws.md).
 
 **Por que saiu do GitHub.** O monitor antigo era um fluxo agendado do GitHub
 que rodava a cada 30 minutos: uma queda logo depois de uma consulta levava meia
